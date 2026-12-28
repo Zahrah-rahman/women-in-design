@@ -5,3 +5,7 @@
 April Greiman
 
 [Updated April Grieman Page](https://zahrah-rahman.github.io/women-in-design/)
+Version 2
+
+[Corrected Errors in April Greiman Page](https://zahrah-rahman.github.io/women-in-design/)
+Version 3
