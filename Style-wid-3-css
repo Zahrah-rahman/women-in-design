@@ -1,59 +1,66 @@
+
+
+/*--- HEADINGS ---*/
+
 h1 {
     font-size: 7.594rem;
     line-height: 1.1;
-    color: lab(22.09% -16.84 11.66);
+    color: hsl(222, 27%, 53%);
     margin: 5rem 0 1rem 0;
 }
 
 h2 {
     font-size: 2.250rem;
     margin: 6rem 0 2rem 0;
+    color: hsl(249, 22%, 38%);
 }
 
 blockquote {
     margin: 4rem 0 2rem 0;
+    color: hsl(249, 22%, 38%);
 }
 
-/*-- navigation --*/
+/*--- NAVIGATION ---*/
 
 .gridimage {
     display: grid;
     column-gap: 10px;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    
 }
 
 .responsivenav {
-    background: oklab(26.111% 0.02753 0.02754);
-    padding-bottom: 10px;
-    /* font-display: flex; */
+    background: hsl(248, 24%, 25%);
+    padding: 10px 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
 }
 
 #logo {
     font-size: 2rem;
-    color: hsl(119, 21%, 47%);
-    
+    color: hwb(255 96% 3%);
     font-weight: 600;
     padding-left: 35px;
 }
 
 #logo p {
-    font-family: 'Merriweather', serif;
+    font-family: "Merriweather", serif;
 }
 
-/*-- STYLING LINKS --*/
+/*--- STYLING LINKS ---*/
 
 a {
-    color: #5d6332;
+    color: hsl(222, 27%, 53%);
     text-decoration: none;
     border-bottom: 2px dotted;
-    font-weight: 600;}
+    font-weight: 600;
+    transition: color 0.3s ease-in-out;
+}
+
 a:hover {
-    color: hsl(140, 59%, 16%);
-    transition: all 0.3s ease-in-out;}
+    color: hsl(276, 38%, 67%);
+}
 
 nav {
     display: flex;
@@ -66,30 +73,35 @@ nav ul {
     text-transform: uppercase;
     letter-spacing: 1px;
     list-style-type: none;
-    padding-right: 70px;
+    padding: 0 70px 0 0;
+    margin: 0;
 }
+
 nav ul li {
-    display: inline;
+    display: inline-block;
     margin: 5px;
 }
+
 nav a {
     border-bottom: none;
-    text-decoration: none; /* ADD THIS */
-    color: #f7f7f7;
+    text-decoration: none;
+    color: hwb(255 96% 3%);
     padding: 10px;
 }
 
 nav a:hover {
-    color: hsl(140, 53%, 18%);
-    transition: all 0.3s ease-in-out;
+    color: hsl(276, 38%, 67%);
 }
 
-
+/*--- LIGHT SECTION ---*/
 
 .light {
-    background: hwb(130 14% 77%);
+    background: hsl(251, 26%, 92%);
+    color: hsl(249, 22%, 38%);
     padding: 3rem 0;
-} 
+}
+
+/*--- BOOK LIST ---*/
 
 .books ul {
     padding-left: 0;
@@ -98,20 +110,73 @@ nav a:hover {
 
 .books li {
     padding-bottom: 1rem;
-} 
+}
+
+/*--- FOOTER ---*/
 
 footer {
-   background: #333333;
-   color: #f7f7f7;
-   text-align: center;
-   padding: 3rem 0;
-} 
+    background: hwb(248 19% 69%);
+    color: hwb(255 96% 3%);
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
 footer a {
-    color: #fbd681;
+    color: hsl(276, 38%, 67%);
 }
+
 footer a:hover {
-    color: #f7f7f7;
+    color: hsl(276, 38%, 67%);
 }
+
+/*--- DIVIDER ---*/
+
 hr {
     margin: 3rem 0;
+    border: 0;
+    height: 1px;
+    background: hsl(240, 1%, 80%);
+}
+
+/*--- RESPONSIVE DESIGN ---*/
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 3.5rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+        margin: 4rem 0 1.5rem 0;
+    }
+
+    .responsivenav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #logo {
+        padding-left: 0;
+        text-align: center;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul {
+        padding: 0;
+        text-align: center;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 10px;
+    }
+
+    .gridimage {
+        grid-template-columns: 1fr;
+    }
 }
